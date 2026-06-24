@@ -1,0 +1,14 @@
+version: '3.9'
+services:
+
+  livecricket_blue:
+    image: livecricket:1.0.0
+    container_name: livecricket_blue
+    ports:
+      - "8080:8080"
+
+  livecricket_green:
+    image: livecricket:2.0.0
+    container_name: livecricket_green
+    ports:
+      - "9090:8080"   # exposed only for testing, not public

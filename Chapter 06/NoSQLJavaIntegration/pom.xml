@@ -1,0 +1,82 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.learning.java.chapter6</groupId>
+  <artifactId>NoSQLJavaIntegration</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <name>NoSQLJavaIntegration</name>
+  <description>NoSQL and Java Integration system</description>
+  <dependencies>
+	<dependency>
+		  <groupId>redis.clients</groupId>
+		  <artifactId>jedis</artifactId>
+		  <version>5.1.0</version>
+	</dependency>
+	<dependency>
+		  <groupId>com.github.codemonstur</groupId>
+		  <artifactId>embedded-redis</artifactId>
+		  <version>1.4.3</version>
+	</dependency>	
+	
+    <!-- MongoDB Java Driver -->
+    <dependency>
+        <groupId>org.mongodb</groupId>
+        <artifactId>mongodb-driver-sync</artifactId>
+        <version>4.11.0</version>
+    </dependency>
+
+    <!-- Embedded MongoDB -->
+    <dependency>
+        <groupId>de.flapdoodle.embed</groupId>
+        <artifactId>de.flapdoodle.embed.mongo</artifactId>
+        <version>3.5.4</version>
+    </dependency>
+
+    <!-- SLF4J to suppress warnings -->
+<!--    <dependency>
+        <groupId>org.slf4j</groupId>
+        <artifactId>slf4j-simple</artifactId>
+        <version>2.0.13</version>
+    </dependency>-->
+	<!-- SLF4J API (1.7.x) -->
+	<dependency>
+	    <groupId>org.slf4j</groupId>
+	    <artifactId>slf4j-api</artifactId>
+	    <version>1.7.36</version>
+	</dependency>
+	
+	<!-- SLF4J Simple Binding (1.7.x) -->
+	<dependency>
+	    <groupId>org.slf4j</groupId>
+	    <artifactId>slf4j-simple</artifactId>
+	    <version>1.7.36</version>
+	</dependency>    
+	<dependency>
+	    <groupId>org.duckdb</groupId>
+	    <artifactId>duckdb_jdbc</artifactId>
+	    <version>1.0.0</version> <!-- You can update to latest if available -->
+	</dependency>	
+
+	<dependency>
+	    <groupId>org.neo4j</groupId>
+	    <artifactId>neo4j</artifactId>
+	    <version>5.10.0</version>
+	</dependency>
+	
+	
+  </dependencies>
+  
+
+  
+  <build>
+    <sourceDirectory>src</sourceDirectory>
+    <plugins>
+      <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <release>17</release>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

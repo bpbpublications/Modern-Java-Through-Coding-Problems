@@ -1,0 +1,26 @@
+<bankingReport>
+    <transaction>
+        <id>TXN1001</id>
+        <amount>2500.00</amount>
+        <type>Credit</type>
+        <status>Completed</status>
+    </transaction>
+    <transaction>
+        <id>TXN1002</id>
+        <amount>700.00</amount>
+        <type>Debit</type>
+        <status>Failed</status>
+    </transaction>
+    <transaction>
+        <id>TXN1003</id>
+        <amount>800.00</amount>
+        <type>Credit</type>
+        <status>Completed</status>
+    </transaction>	
+    <transaction>
+        <id>TXN1004</id>
+        <amount>100.00</amount>
+        <type>Debit</type>
+        <status>Completed</status>
+    </transaction>	
+</bankingReport>

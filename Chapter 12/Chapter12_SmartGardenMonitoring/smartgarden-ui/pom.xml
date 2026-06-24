@@ -1,0 +1,44 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.learning.java.chapter12</groupId>
+    <artifactId>Chapter12_SmartGardenMonitoring</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>smartgarden-ui</artifactId>
+  <packaging>war</packaging>
+  <name>smartgarden-ui</name>
+  <description>Smart Garden web based project</description>
+  
+  <dependencies>
+    <dependency>
+    	<!-- Servlet API -->
+        <groupId>javax.servlet</groupId>
+        <artifactId>javax.servlet-api</artifactId>
+        <version>4.0.0</version>
+        <scope>provided</scope>
+    </dependency>
+    <!-- Internal dependency -->
+    <dependency>
+        <groupId>com.learning.java.chapter12</groupId>
+        <artifactId>smartgarden-api</artifactId>
+        <version>1.0.0</version>
+    </dependency>
+  </dependencies>
+
+    <build>
+        <plugins>
+            <!-- Tomcat Maven Plugin -->
+            <plugin>
+                <groupId>org.apache.tomcat.maven</groupId>
+                <artifactId>tomcat7-maven-plugin</artifactId>
+                <version>2.2</version>
+                <configuration>
+                    <path>/smartgarden</path>
+                    <port>8080</port>
+                </configuration>
+            </plugin>
+
+        </plugins>
+    </build>
+</project>

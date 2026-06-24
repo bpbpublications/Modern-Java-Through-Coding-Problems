@@ -1,0 +1,21 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.learning.java.chapter12</groupId>
+  <artifactId>Chapter12_SmartGardenMonitoring</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <name>Chapter12_SmartGarderMonitoring</name>
+  <description>Chapter12 Smart Garder Monitoring Application</description>
+  <modules>
+  	<module>smartgarden-data</module>
+  	<module>smartgarden-api</module>
+  	<module>smartgarden-ui</module>
+  </modules>
+  
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+</properties>
+  
+  
+</project>

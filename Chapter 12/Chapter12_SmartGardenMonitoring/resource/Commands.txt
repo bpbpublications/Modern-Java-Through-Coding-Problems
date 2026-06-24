@@ -1,0 +1,26 @@
+Run this command from CMD
+
+  jlink ^
+  --module-path "%JAVA_HOME%\jmods;modules" ^
+  --add-modules com.learning.java.chapter12.api ^
+  --launcher garden=com.learning.java.chapter12.api/com.learning.java.chapter12.api.SmartGardenServer ^
+  --output smartgarden-runtime ^
+  --strip-debug --compress=2 --no-header-files --no-man-pages
+  
+  
+Run this command from CMD
+
+jpackage ^
+  --type app-image ^
+  --name SmartGarden ^
+  --app-version 1.0 ^
+  --input modules ^
+  --main-jar smartgarden-api-1.0.0.jar ^
+  --main-class com.learning.java.chapter12.api.SmartGardenServer ^
+  --runtime-image smartgarden-runtime ^
+  --icon resource\Garden.ico ^
+  --description "Smart Garden Monitoring System built with Java 17 Modules"
+  
+
+  
+ 

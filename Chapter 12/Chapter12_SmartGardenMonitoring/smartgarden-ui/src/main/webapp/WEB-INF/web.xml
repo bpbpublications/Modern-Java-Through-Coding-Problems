@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app 
+	xmlns="https://jakarta.ee/xml/ns/jakartaee" 
+	version="5.0">
+    <servlet>
+        <servlet-name>DashboardServlet</servlet-name>
+        <servlet-class>com.learning.java.chapter12.ui.DashboardServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DashboardServlet</servlet-name>
+        <url-pattern>/dashboard</url-pattern>
+    </servlet-mapping>	
+</web-app>
+
+
+

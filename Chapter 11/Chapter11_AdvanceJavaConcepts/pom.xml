@@ -1,0 +1,44 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.learning.java.chapter11</groupId>
+  <artifactId>Chapter11_AdvanceJavaConcepts</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <name>Chapter11_AdvanceJavaConcepts</name>
+  <description>Chapter11 Advance Java Concepts</description>
+  
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+  </properties>  
+  
+  <dependencies>
+	  <dependency>
+		  <groupId>dev.langchain4j</groupId>
+		  <artifactId>langchain4j</artifactId>
+		  <version>0.32.0</version>
+	  </dependency>
+	  <dependency>
+		  <groupId>dev.langchain4j</groupId>
+		  <artifactId>langchain4j-open-ai</artifactId>
+		  <version>0.32.0</version>
+	  </dependency>
+  </dependencies>
+  
+  
+  <build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.11.0</version>
+            <configuration>
+                <compilerArgs>
+                	 <!-- Enable incubator modules -->
+                    <arg>--add-modules</arg>
+                    <arg>jdk.incubator.vector,jdk.incubator.foreign</arg>
+                </compilerArgs>
+            </configuration>
+        </plugin>
+    </plugins>
+  </build>
+</project>

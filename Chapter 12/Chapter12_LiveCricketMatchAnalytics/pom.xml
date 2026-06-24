@@ -1,0 +1,84 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.learning.java.chapter12</groupId>
+  <artifactId>Chapter12_LiveCricketMatchAnalytics</artifactId>
+  <version>1.0.0</version>
+  <name>Chapter12_LiveCricketMatchAnalytics</name>
+  <description>Chapter12 Live Cricket Match Analytics</description>
+  
+  <properties>
+    <maven.compiler.release>17</maven.compiler.release>
+    <main.class>com.learning.java.chapter12.api.RunCricketAnalyzerApp</main.class>
+  </properties>
+  
+  <!-- ============================
+      COMMON DEPENDENCIES
+     ============================ -->
+    <dependencies>    
+		<!-- Embedded Jetty for executable jar (servlet support) -->
+	    <dependency>
+	      <groupId>org.eclipse.jetty</groupId>
+	      <artifactId>jetty-server</artifactId>
+	      <version>11.0.15</version>
+	    </dependency>
+	    <dependency>
+	      <groupId>org.eclipse.jetty</groupId>
+	      <artifactId>jetty-servlet</artifactId>
+	      <version>11.0.15</version>
+	    </dependency>       
+        <!-- JSON (Jackson) -->
+	    <dependency>
+	      <groupId>com.fasterxml.jackson.core</groupId>
+	      <artifactId>jackson-databind</artifactId>
+	      <version>2.15.2</version>
+	    </dependency>	 	    
+		<dependency>
+		    <groupId>com.fasterxml.jackson.datatype</groupId>
+		    <artifactId>jackson-datatype-jsr310</artifactId>
+		    <version>2.15.2</version>
+		</dependency>	    
+	       
+	    <!-- Servlet API for WAR packaging (provided when running in container) -->
+	    <dependency>
+	      <groupId>jakarta.servlet</groupId>
+	      <artifactId>jakarta.servlet-api</artifactId>
+	      <version>5.0.0</version>
+	      <scope>provided</scope>
+	    </dependency>	    
+	    <!-- Logging -->
+	    <dependency>
+	      <groupId>ch.qos.logback</groupId>
+	      <artifactId>logback-classic</artifactId>
+	      <version>1.4.11</version>
+	    </dependency>	   
+    </dependencies>
+  
+  
+	<build>	
+	    <plugins>
+	         <!-- Create executable jar (shade) -->
+	        <plugin>
+	            <groupId>org.apache.maven.plugins</groupId>
+	            <artifactId>maven-shade-plugin</artifactId>
+	            <version>3.5.0</version>
+	            <executions>
+	                <execution>
+	                    <phase>package</phase>
+	                    <goals><goal>shade</goal></goals>
+	                    <configuration>
+	                    	<finalName>Chapter12_LiveCricketMatchAnalytics-FatJar</finalName>
+	                    	<createDependencyReducedPom>false</createDependencyReducedPom>
+	                        <transformers>
+	                            <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+	                                <mainClass>${main.class}</mainClass>
+	                            </transformer>
+	                        </transformers>
+	                    </configuration>
+	                </execution>
+	            </executions>
+	        </plugin>
+	    </plugins>
+	</build>
+  
+  
+</project>

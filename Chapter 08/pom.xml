@@ -1,0 +1,66 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.learning.java.chapter8</groupId>
+  <artifactId>Chapter8_TaskAutomation</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <name>Chapter8_TaskAutomatoin</name>
+  <description>Task Automation in Java with Scheduling, File, Email, and Workflow</description>
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+  </properties>
+  <dependencies>  
+	<dependency>
+	    <groupId>org.quartz-scheduler</groupId>
+	    <artifactId>quartz</artifactId>
+	    <version>2.3.2</version>
+	    <exclusions>
+	    	<exclusion>
+	    		<groupId>org.slf4j</groupId>
+	    		<artifactId>slf4j-api</artifactId>
+	    	</exclusion>
+	    </exclusions>
+	</dependency>  
+	<dependency>
+	    <groupId>org.slf4j</groupId>
+	    <artifactId>slf4j-simple</artifactId>
+	    <version>2.0.13</version>
+	</dependency>		
+	
+	<dependency>
+	    <groupId>commons-io</groupId>
+	    <artifactId>commons-io</artifactId>
+	    <version>2.15.1</version> 
+	</dependency>
+	
+    <!-- Jakarta API -->
+	<dependency>
+		<groupId>jakarta.mail</groupId>
+		<artifactId>jakarta.mail-api</artifactId>
+		<version>2.1.3</version>
+	</dependency>
+	
+	<!-- Runtime implementation -->
+	<dependency>
+		<groupId>org.eclipse.angus</groupId>
+		<artifactId>jakarta.mail</artifactId>
+		<version>2.0.3</version>
+	</dependency>
+
+	<dependency> 
+		<groupId>xyz.capybara</groupId> 
+		<artifactId>clamav-client</artifactId> 
+		<version>1.0.1</version> 
+	</dependency>
+	
+    <!-- iText 7 Core -->
+    <dependency>
+        <groupId>com.itextpdf</groupId>
+        <artifactId>itext7-core</artifactId>
+        <version>7.2.5</version> <!-- latest stable -->
+        <type>pom</type>
+    </dependency>	
+	
+  </dependencies>  
+  
+</project>
